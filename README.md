@@ -48,7 +48,7 @@ No additional dependencies required! The script uses standard macOS command-line
 
 ```bash
 # Download the script
-curl -O https://raw.githubusercontent.com/lukszar/mDNS-discovery/main/mdns_scan.sh
+curl -O https://raw.githubusercontent.com/lukszar/mDNS-discovery/master/mdns_scan.sh
 
 # Make it executable
 chmod +x mdns_scan.sh
